@@ -1,7 +1,7 @@
 <!-- omit in toc -->
 
 # Awesome DICOM [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
-🔒 Laatste security check: 2026-12-23 11:23 CET
+🔒 Laatste security check: 2026-12-23 21:03 CET
 
 > A curated list of awesome DICOM resources and libraries.
 
