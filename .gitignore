@@ -4,3 +4,37 @@
 # Editor
 .vscode/
 .idea/
+
+# Geheimen en privégegevens: nooit in de repo
+.env
+.env.*
+*.p8
+*.p12
+*.pfx
+*.pem
+*.key
+*.jks
+*.keystore
+keystore.properties
+*.mobileprovision
+*service-account*.json
+*wachtwoord*.txt
+*password*.txt
+*credentials*.txt
+*credentials*.json
+*secrets*.txt
+*-codes.txt
+!.env.example
+!.env.sample
+
+# Systeem-, NAS- en tijdelijke bestanden
+._*
+.smbdelete*
+@eaDir/
+\#recycle/
+Thumbs.db
+*.swp
+*~
+*.log
+*.bak
+*.orig
